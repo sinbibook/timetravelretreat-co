@@ -444,7 +444,7 @@ class HeaderFooterMapper extends BaseDataMapper {
     mapFooterRuralStayMark() {
         const footer = this.safeGet(this.data, 'homepage.customFields.footer') || {};
         const marks = Array.isArray(footer.ruralStayMarks)
-            ? footer.ruralStayMarks.slice(0, 2)
+            ? footer.ruralStayMarks.slice(0, 3)
             : [footer.ruralStayMark];
         const count = marks.filter(mark => mark && mark.url).length;
 
@@ -454,8 +454,8 @@ class HeaderFooterMapper extends BaseDataMapper {
                 const mark = marks[index];
                 const url = mark && mark.url ? String(mark.url) : '';
                 img.style.display = url ? 'inline-block' : 'none';
-                img.style.maxWidth = count > 1 ? 'calc((100% - 12px) / 2)' : '';
-                img.style.marginLeft = index && url && marks[0] && marks[0].url ? '12px' : '';
+                img.style.maxWidth = count > 1 ? 'calc((100% - ' + 12 * (count - 1) + 'px) / ' + count + ')' : '';
+                img.style.marginLeft = url && marks.slice(0, index).some(function (prev) { return prev && prev.url; }) ? '12px' : '';
                 if (!url) {
                     img.removeAttribute('src');
                     return;
