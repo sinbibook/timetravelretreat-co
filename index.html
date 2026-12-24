@@ -6,6 +6,9 @@
     <title>제주 시간여행 키즈 가족 휴양 펜션 - 홈</title>
     <meta name="description" content="애월 곽지해수욕장 인근 제주 시간여행 키즈 가족 휴양 펜션입니다. 아이들을 위한 키즈 객실, 넓은 가족실 등 모든 단위 고객 방문 가능합니다.">
     <meta name="keywords" content="제주펜션,제주키즈펜션,제주바베큐펜션,제주도펜션,제주도키즈펜션,제주도바베큐펜션,제주펜션,제주키즈펜션,제주바베큐펜션">
+    <!-- 랜딩페이지를 켠 숙소면 landing.html 로 보낸다 (화면이 그려지기 전에 판단) -->
+    <script src="js/landing-gate.js"></script>
+
     <!-- Preload critical resources -->
     <link rel="preload" href="styles/common.css" as="style">
     <link rel="preload" href="styles/index.css" as="style">
@@ -20,14 +23,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="제주 시간여행 키즈 가족 휴양 펜션 - 홈" />
   <meta property="og:description" content="애월 곽지해수욕장 인근 제주 시간여행 키즈 가족 휴양 펜션입니다. 아이들을 위한 키즈 객실, 넓은 가족실 등 모든 단위 고객 방문 가능합니다." />
-  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/02/nuEwf5I4hH93.jpg" />
+  <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/02/X15BukghKjLV.jpg" />
   <meta property="og:url" content="https://timetravelretreat.co.kr" />
 
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="제주 시간여행 키즈 가족 휴양 펜션 - 홈" />
   <meta name="twitter:description" content="애월 곽지해수욕장 인근 제주 시간여행 키즈 가족 휴양 펜션입니다. 아이들을 위한 키즈 객실, 넓은 가족실 등 모든 단위 고객 방문 가능합니다." />
-  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/02/nuEwf5I4hH93.jpg" />
+  <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/02/X15BukghKjLV.jpg" />
   <meta name="naver-site-verification" content="04819aa9ff610650c54e65d199e7e5c03c7c6694" />
   <meta name="google-site-verification" content="SkzBZo1iQt_J9lKDdt39dnfl8ihAmQ0wFXwfCDN1tvA" />
 </head>
@@ -45,15 +48,6 @@
         <button class="section-dot" data-section="5" aria-label="Closing"></button>
     </nav>
 
-    <!-- Mobile Floating Book Now Button -->
-    <button class="mobile-floating-book-btn" aria-label="Book Now">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
-            <path d="M3 9H21" stroke="currentColor" stroke-width="2"/>
-            <path d="M8 2V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-            <path d="M16 2V6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-    </button>
 
     <!-- 메인 소개 섹션 custom-field -->
     <section class="hero-section">
@@ -210,6 +204,7 @@
     <script src="js/data-mapper/pages/index-mapper.js"></script>
 
     <!-- Header Footer Mapper -->
+    <script src="js/trip-float-buttons.js"></script>
     <script src="js/data-mapper/pages/header-footer-mapper.js"></script>
 
     <!-- Header and Footer Loader -->

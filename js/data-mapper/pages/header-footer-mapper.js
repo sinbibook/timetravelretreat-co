@@ -125,15 +125,6 @@ class HeaderFooterMapper extends BaseDataMapper {
                 window.open(realtimeBookingUrl, '_blank');
             });
         });
-
-        // 모바일 플로팅 예약 버튼에도 같은 링크 설정
-        const floatingBookBtn = document.querySelector('.mobile-floating-book-btn');
-        if (floatingBookBtn) {
-            floatingBookBtn.setAttribute('data-realtime-booking-url', realtimeBookingUrl);
-            floatingBookBtn.addEventListener('click', () => {
-                window.open(realtimeBookingUrl, '_blank');
-            });
-        }
     }
 
     /**
@@ -640,6 +631,11 @@ class HeaderFooterMapper extends BaseDataMapper {
         if (!this.isDataLoaded) {
             console.error('Cannot map header/footer: data not loaded');
             return;
+        }
+
+        // 우측 하단 예약하기 · 상담하기 (js/trip-float-buttons.js, 전 template-* 공통)
+        if (window.TripFloatButtons) {
+            window.TripFloatButtons.render(this.data.property || {});
         }
 
         // 동시에 실행
